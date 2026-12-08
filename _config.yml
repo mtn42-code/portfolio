@@ -9,6 +9,9 @@
 # Site Settings
 title                    : "Micah Niles-Racusin"
 name                     : "Micah Niles-Racusin"
+
+url: "https://mtn42-code.github.io"
+baseurl: "/portfolio"
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
 description              : "Mechanical engineering student at Cornell."
