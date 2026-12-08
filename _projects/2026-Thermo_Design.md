@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: Automotive Air Conditioning System Redesign
