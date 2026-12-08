@@ -187,7 +187,15 @@ The final truss has eight joints and thirteen members (13 + 3 = 2 × 8). The low
 
 The uniform pedestrian load on one longitudinal truss is 15/12 = 1.25 kN/m. Each interior lower joint receives 3.75 kN and each end joint receives 1.875 kN. Taking moments about A gives
 
-$$12H_y-3.75(3+6+9)-1.875(12)=0.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mn>12</mn><msub><mi>H</mi><mi>y</mi></msub>
+<mo>−</mo><mn>3.75</mn><mo>(</mo><mn>3</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>9</mn><mo>)</mo>
+<mo>−</mo><mn>1.875</mn><mo>(</mo><mn>12</mn><mo>)</mo><mo>=</mo><mn>0</mn><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 Thus H_y = A_y = 7.5 kN, and A_x = 0. Including the final equivalent dead load, the vertical reactions become approximately 7.963 kN each per truss.
 
@@ -195,15 +203,54 @@ Thus H_y = A_y = 7.5 kN, and A_x = 0. Including the final equivalent dead load, 
 
 I assumed all unknown member forces acted in tension. A negative result indicates compression. At joint A:
 
-$$\sum F_y=0:\quad 7.5-1.875+\frac{2.5}{\sqrt{3^2+2.5^2}}N_{AB}=0$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mo>∑</mo><msub><mi>F</mi><mi>y</mi></msub><mo>=</mo><mn>0</mn><mo>:</mo>
+<mspace width="1em"/>
+<mn>7.5</mn><mo>−</mo><mn>1.875</mn><mo>+</mo>
+<mfrac><mn>2.5</mn><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>2.5</mn><mn>2</mn></msup></mrow></msqrt></mfrac>
+<msub><mi>N</mi><mtext>AB</mtext></msub><mo>=</mo><mn>0</mn>
+</mrow>
+</math>
+</div>
 
-$$\sum F_x=0:\quad N_{AC}+\frac{3}{\sqrt{3^2+2.5^2}}N_{AB}=0$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mo>∑</mo><msub><mi>F</mi><mi>x</mi></msub><mo>=</mo><mn>0</mn><mo>:</mo>
+<mspace width="1em"/>
+<msub><mi>N</mi><mtext>AC</mtext></msub><mo>+</mo>
+<mfrac><mn>3</mn><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>2.5</mn><mn>2</mn></msup></mrow></msqrt></mfrac>
+<msub><mi>N</mi><mtext>AB</mtext></msub><mo>=</mo><mn>0</mn>
+</mrow>
+</math>
+</div>
 
 These give N_AB = −8.787 kN and N_AC = +6.750 kN. At C, vertical equilibrium gives N_BC = 3.750 kN, and horizontal equilibrium gives N_CE = N_AC. At B, the two remaining unknowns are obtained from the horizontal and vertical equations:
 
-$$-\frac{3N_{AB}}{\sqrt{15.25}}+\frac{3N_{BD}}{\sqrt{9.25}}+\frac{3N_{BE}}{\sqrt{15.25}}=0$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mo>−</mo><mfrac><mrow><mn>3</mn><msub><mi>N</mi><mtext>AB</mtext></msub></mrow><msqrt><mn>15.25</mn></msqrt></mfrac>
+<mo>+</mo><mfrac><mrow><mn>3</mn><msub><mi>N</mi><mtext>BD</mtext></msub></mrow><msqrt><mn>9.25</mn></msqrt></mfrac>
+<mo>+</mo><mfrac><mrow><mn>3</mn><msub><mi>N</mi><mtext>BE</mtext></msub></mrow><msqrt><mn>15.25</mn></msqrt></mfrac>
+<mo>=</mo><mn>0</mn>
+</mrow>
+</math>
+</div>
 
-$$-\frac{2.5N_{AB}}{\sqrt{15.25}}-N_{BC}+\frac{0.5N_{BD}}{\sqrt{9.25}}-\frac{2.5N_{BE}}{\sqrt{15.25}}=0$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mo>−</mo><mfrac><mrow><mn>2.5</mn><msub><mi>N</mi><mtext>AB</mtext></msub></mrow><msqrt><mn>15.25</mn></msqrt></mfrac>
+<mo>−</mo><msub><mi>N</mi><mtext>BC</mtext></msub>
+<mo>+</mo><mfrac><mrow><mn>0.5</mn><msub><mi>N</mi><mtext>BD</mtext></msub></mrow><msqrt><mn>9.25</mn></msqrt></mfrac>
+<mo>−</mo><mfrac><mrow><mn>2.5</mn><msub><mi>N</mi><mtext>BE</mtext></msub></mrow><msqrt><mn>15.25</mn></msqrt></mfrac>
+<mo>=</mo><mn>0</mn>
+</mrow>
+</math>
+</div>
 
 This gives N_BD = −7.603 kN and N_BE = +0.976 kN. The center vertical carries 2.500 kN in tension by equilibrium at D. Symmetry establishes the remaining forces.
 
@@ -223,15 +270,51 @@ The assumed aluminum properties are E = 69 GPa, yield strength 276 MPa, and dens
 
 For a circular hollow section with outside diameter D and wall thickness t:
 
-$$A=\pi t(D-t),\qquad I=\frac{\pi}{64}[D^4-(D-2t)^4].$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>A</mi><mo>=</mo><mi>π</mi><mi>t</mi><mo>(</mo><mi>D</mi><mo>−</mo><mi>t</mi><mo>)</mo>
+<mo>,</mo><mspace width="2em"/>
+<mi>I</mi><mo>=</mo><mfrac><mi>π</mi><mn>64</mn></mfrac>
+<mo>[</mo><msup><mi>D</mi><mn>4</mn></msup><mo>−</mo>
+<msup><mrow><mo>(</mo><mi>D</mi><mo>−</mo><mn>2</mn><mi>t</mi><mo>)</mo></mrow><mn>4</mn></msup><mo>]</mo><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 For an I-beam with flange width b, height h, flange thickness t_f and web thickness t_w:
 
-$$A=2bt_f+(h-2t_f)t_w,\qquad I=\frac{bh^3-(b-t_w)(h-2t_f)^3}{12}.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>A</mi><mo>=</mo><mn>2</mn><mi>b</mi><msub><mi>t</mi><mi>f</mi></msub>
+<mo>+</mo><mo>(</mo><mi>h</mi><mo>−</mo><mn>2</mn><msub><mi>t</mi><mi>f</mi></msub><mo>)</mo><msub><mi>t</mi><mi>w</mi></msub>
+<mo>,</mo><mspace width="2em"/>
+<mi>I</mi><mo>=</mo>
+<mfrac>
+<mrow><mi>b</mi><msup><mi>h</mi><mn>3</mn></msup><mo>−</mo>
+<mo>(</mo><mi>b</mi><mo>−</mo><msub><mi>t</mi><mi>w</mi></msub><mo>)</mo>
+<msup><mrow><mo>(</mo><mi>h</mi><mo>−</mo><mn>2</mn><msub><mi>t</mi><mi>f</mi></msub><mo>)</mo></mrow><mn>3</mn></msup></mrow>
+<mn>12</mn>
+</mfrac><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 The axial yielding check is FS_y = 276A/|N|. For the lower chord, the reported diagnostic combined normal stress is
 
-$$\sigma_{\max}=\frac{|N|}{A}+\frac{M_{\max}h}{2I},\qquad M_{\max}=\frac{w_s L_p^2}{8}.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msub><mi>σ</mi><mtext>max</mtext></msub><mo>=</mo>
+<mfrac><mrow><mo>|</mo><mi>N</mi><mo>|</mo></mrow><mi>A</mi></mfrac>
+<mo>+</mo><mfrac><mrow><msub><mi>M</mi><mtext>max</mtext></msub><mi>h</mi></mrow><mrow><mn>2</mn><mi>I</mi></mrow></mfrac>
+<mo>,</mo><mspace width="2em"/>
+<msub><mi>M</mi><mtext>max</mtext></msub><mo>=</mo>
+<mfrac><mrow><msub><mi>w</mi><mi>s</mi></msub><msubsup><mi>L</mi><mi>p</mi><mn>2</mn></msubsup></mrow><mn>8</mn></mfrac><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 Here w_s is the equivalent distributed dead load and L_p = 3000 mm. The lower-chord combined stress was reported but not imposed as an optimization constraint. The final reported results are:
 
@@ -251,7 +334,18 @@ Here w_s is the equivalent distributed dead load and L_p = 3000 mm. The lower-ch
 
 For a downward unit load at joint j, I calculated the virtual axial force n in each member and used
 
-$$\delta_j=\sum_i\frac{N_i n_{ij}L_i}{EA_i}.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msub><mi>δ</mi><mi>j</mi></msub><mo>=</mo>
+<munder><mo>∑</mo><mi>i</mi></munder>
+<mfrac>
+<mrow><msub><mi>N</mi><mi>i</mi></msub><msub><mi>n</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msub><mi>L</mi><mi>i</mi></msub></mrow>
+<mrow><mi>E</mi><msub><mi>A</mi><mi>i</mi></msub></mrow>
+</mfrac><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 The following table records the normalized virtual forces for the final geometry (values are per individual member):
 
@@ -273,21 +367,82 @@ The following table records the normalized virtual forces for the final geometry
 
 Grouping symmetric members gives the following expressions (areas in mm², downward displacements in mm):
 
-$$\delta_C=\lambda\left(\frac{776.7803}{A_1}+\frac{339.7678}{A_2}+\frac{352.1739}{A_3}+\frac{352.1739}{A_4}+\frac{135.8696}{A_5}+\frac{18.1159}{A_6}-\frac{14.3848}{A_7}\right)$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msub><mi>δ</mi><mi>C</mi></msub><mo>=</mo><mi>λ</mi><mo>(</mo>
+<mfrac><mn>776.7803</mn><msub><mi>A</mi><mn>1</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>339.7678</mn><msub><mi>A</mi><mn>2</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>352.1739</mn><msub><mi>A</mi><mn>3</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>352.1739</mn><msub><mi>A</mi><mn>4</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>135.8696</mn><msub><mi>A</mi><mn>5</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>18.1159</mn><msub><mi>A</mi><mn>6</mn></msub></mfrac><mo>−</mo>
+<mfrac><mn>14.3848</mn><msub><mi>A</mi><mn>7</mn></msub></mfrac><mo>)</mo>
+</mrow>
+</math>
+</div>
 
-$$\delta_E=\lambda\left(\frac{776.7803}{A_1}+\frac{679.5357}{A_2}+\frac{352.1739}{A_3}+\frac{352.1739}{A_4}+\frac{36.2319}{A_6}+\frac{57.5393}{A_7}\right).$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msub><mi>δ</mi><mi>E</mi></msub><mo>=</mo><mi>λ</mi><mo>(</mo>
+<mfrac><mn>776.7803</mn><msub><mi>A</mi><mn>1</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>679.5357</mn><msub><mi>A</mi><mn>2</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>352.1739</mn><msub><mi>A</mi><mn>3</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>352.1739</mn><msub><mi>A</mi><mn>4</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>36.2319</mn><msub><mi>A</mi><mn>6</mn></msub></mfrac><mo>+</mo>
+<mfrac><mn>57.5393</mn><msub><mi>A</mi><mn>7</mn></msub></mfrac><mo>)</mo><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 Since lower chord members carry transverse dead load, I also considered local bending between their pin-connected ends. With local coordinate x measured along a 3 m panel,
 
-$$V(x)=w_s(L_p/2-x),\qquad M(x)=\frac{w_s}{2}x(L_p-x).$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>V</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+<msub><mi>w</mi><mi>s</mi></msub><mo>(</mo><msub><mi>L</mi><mi>p</mi></msub><mo>/</mo><mn>2</mn><mo>−</mo><mi>x</mi><mo>)</mo>
+<mo>,</mo><mspace width="2em"/>
+<mi>M</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+<mfrac><msub><mi>w</mi><mi>s</mi></msub><mn>2</mn></mfrac>
+<mi>x</mi><mo>(</mo><msub><mi>L</mi><mi>p</mi></msub><mo>−</mo><mi>x</mi><mo>)</mo><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 A virtual midpoint unit load gives m(x) = x/2 in the left half and (L_p − x)/2 in the right half. Integrating the bending virtual work yields
 
-$$\delta_{\mathrm{local}}=\int_0^{L_p}\frac{M(x)m(x)}{EI}\,dx=\frac{5w_sL_p^4}{384EI}.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msub><mi>δ</mi><mtext>local</mtext></msub><mo>=</mo>
+<msubsup><mo>∫</mo><mn>0</mn><msub><mi>L</mi><mi>p</mi></msub></msubsup>
+<mfrac>
+<mrow><mi>M</mi><mo>(</mo><mi>x</mi><mo>)</mo><mi>m</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow>
+<mrow><mi>E</mi><mi>I</mi></mrow>
+</mfrac>
+<mspace width="0.2em"/><mi>d</mi><mi>x</mi><mo>=</mo>
+<mfrac>
+<mrow><mn>5</mn><msub><mi>w</mi><mi>s</mi></msub><msubsup><mi>L</mi><mi>p</mi><mn>4</mn></msubsup></mrow>
+<mrow><mn>384</mn><mi>E</mi><mi>I</mi></mrow>
+</mfrac><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 The total inner-panel midpoint displacement equals the average endpoint displacement plus this local contribution. The final MATLAB model retains the handwritten coefficient 35.81, although direct substitution of E = 69 GPa and the stated self-weight coefficient gives 33.7385. I preserve the actual solver equation for reproducibility rather than silently changing it.
 
-$$\delta_{\mathrm{mid}}=\frac{\delta_C+\delta_E}{2}+\frac{35.81R_{\mathrm{total}}}{I_4}.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msub><mi>δ</mi><mtext>mid</mtext></msub><mo>=</mo>
+<mfrac><mrow><msub><mi>δ</mi><mi>C</mi></msub><mo>+</mo><msub><mi>δ</mi><mi>E</mi></msub></mrow><mn>2</mn></mfrac>
+<mo>+</mo>
+<mfrac><mrow><mn>35.81</mn><msub><mi>R</mi><mtext>total</mtext></msub></mrow><msub><mi>I</mi><mn>4</mn></msub></mfrac><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 Using the screenshot values gives δ_C = δ_G ≈ 12.34 mm, δ_E ≈ 14.50 mm and δ_mid ≈ 25.00 mm. The inner-panel midpoint criterion governs the reported optimization. The maximum over the full panel may occur away from the midpoint; it has not been constrained. Indeed, the unequal endpoint displacements imply that the maximum is slightly greater than the midpoint value in this simplified model.
 
@@ -297,7 +452,17 @@ For the three upper transverse bars, the allowable axial stress is 276/3 = 92 MP
 
 For the deck, I used representative Black Locust density 773 kg/m³ and modulus of rupture 133.8 MPa (a bending failure strength, not a true yield stress). A 1 m wide strip spanning 2 m carries pedestrian pressure 1250 N/m² plus its own weight. With thickness t_d in meters and strip width 1 m, the bending-stress condition is
 
-$$\frac{3750+22749.39t_d}{t_d^2}\leq 66.9\times10^6\ \mathrm{Pa}.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mfrac>
+<mrow><mn>3750</mn><mo>+</mo><mn>22749.39</mn><msub><mi>t</mi><mi>d</mi></msub></mrow>
+<msubsup><mi>t</mi><mi>d</mi><mn>2</mn></msubsup>
+</mfrac>
+<mo>≤</mo><mn>66.9</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mspace width="0.2em"/><mtext>Pa</mtext><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 This produces a minimum thickness of approximately 7.66 mm, rounded to 8 mm. The resulting nominal deck mass is 148.416 kg and the simplified bending factor of safety is 2.18. Deflection, concentrated loads, wood grade, moisture, durability and connection details require further checks; this thickness is not a practical decking specification without those checks.
 
@@ -305,19 +470,62 @@ This produces a minimum thickness of approximately 7.66 mm, rounded to 8 mm. The
 
 My handwritten formulation defines the length-weighted area sum (rounded lengths in meters, areas in mm²):
 
-$$R=7.81A_1+6.082A_2+6A_3+6A_4+5A_5+3A_6+7.81A_7.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>R</mi><mo>=</mo>
+<mn>7.81</mn><msub><mi>A</mi><mn>1</mn></msub><mo>+</mo>
+<mn>6.082</mn><msub><mi>A</mi><mn>2</mn></msub><mo>+</mo>
+<mn>6</mn><msub><mi>A</mi><mn>3</mn></msub><mo>+</mo>
+<mn>6</mn><msub><mi>A</mi><mn>4</mn></msub><mo>+</mo>
+<mn>5</mn><msub><mi>A</mi><mn>5</mn></msub><mo>+</mo>
+<mn>3</mn><msub><mi>A</mi><mn>6</mn></msub><mo>+</mo>
+<mn>7.81</mn><msub><mi>A</mi><mn>7</mn></msub><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 The fixed component mass is 150.036 kg, so
 
-$$R_{\mathrm{total}}=R+\frac{150.036}{0.0054},\qquad \min m=0.0054R_{\mathrm{total}}.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msub><mi>R</mi><mtext>total</mtext></msub><mo>=</mo><mi>R</mi><mo>+</mo>
+<mfrac><mn>150.036</mn><mn>0.0054</mn></mfrac>
+<mo>,</mo><mspace width="2em"/>
+<mo>min</mo><mi>m</mi><mo>=</mo><mn>0.0054</mn><msub><mi>R</mi><mtext>total</mtext></msub><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 The self-weight is shared equally by the trusses and distributed over 12 m, giving the load multiplier and dead load per lower chord:
 
-$$\lambda=1+1.7658\times10^{-6}R_{\mathrm{total}},\qquad w_s=2.20725\times10^{-6}R_{\mathrm{total}}\ \mathrm{N/mm}.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>λ</mi><mo>=</mo><mn>1</mn><mo>+</mo>
+<mn>1.7658</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><msub><mi>R</mi><mtext>total</mtext></msub>
+<mo>,</mo><mspace width="2em"/>
+<msub><mi>w</mi><mi>s</mi></msub><mo>=</mo>
+<mn>2.20725</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><msub><mi>R</mi><mtext>total</mtext></msub>
+<mspace width="0.2em"/><mtext>N/mm</mtext><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 The five enforced axial area inequalities are
 
-$$A_1\geq63.67\lambda,\quad A_2\geq55.10\lambda,\quad A_5\geq27.17\lambda,\quad A_6\geq18.10\lambda,\quad A_7\geq7.07\lambda.$$
+<div style="overflow-x:auto;margin:1em 0;">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msub><mi>A</mi><mn>1</mn></msub><mo>≥</mo><mn>63.67</mn><mi>λ</mi><mo>,</mo><mspace width="1em"/>
+<msub><mi>A</mi><mn>2</mn></msub><mo>≥</mo><mn>55.10</mn><mi>λ</mi><mo>,</mo><mspace width="1em"/>
+<msub><mi>A</mi><mn>5</mn></msub><mo>≥</mo><mn>27.17</mn><mi>λ</mi><mo>,</mo><mspace width="1em"/>
+<msub><mi>A</mi><mn>6</mn></msub><mo>≥</mo><mn>18.10</mn><mi>λ</mi><mo>,</mo><mspace width="1em"/>
+<msub><mi>A</mi><mn>7</mn></msub><mo>≥</mo><mn>7.07</mn><mi>λ</mi><mo>.</mo>
+</mrow>
+</math>
+</div>
 
 The two enforced displacement constraints are δ_E ≤ 25 mm and δ_mid ≤ 25 mm. The final geometric bounds were:
 
@@ -367,4 +575,4 @@ The main lesson from this project was that minimizing mass is meaningful only wh
 
 **Original handwritten work:** [Concept selection]({{ '/assets/images/notes-7713.webp' | relative_url }}) · [Camelback FBD and equilibrium]({{ '/assets/images/notes-7714.webp' | relative_url }}) · [Member forces and beam selection]({{ '/assets/images/notes-7716.webp' | relative_url }}) · [Section properties and failure analysis]({{ '/assets/images/notes-7717.webp' | relative_url }}) · [Unit-load method]({{ '/assets/images/notes-7718.webp' | relative_url }}) · [Optimization constraints]({{ '/assets/images/notes-7720.webp' | relative_url }}).
 
-**AI assistance disclosure:** ChatGPT was used during the design dialogue to generate and revise MATLAB code, interpret numerical results, and prepare this portfolio narrative and vector drawings from the supplied notes. The figures are reconstructed schematics, not CAD or fabrication drawings. The original notes and MATLAB output are provided as supporting evidence.
+**AI assistance disclosure:** ChatGPT was used during the design dialogue to generate and revise MATLAB code, interpret numerical results, and prepare this portfolio narrative and vector drawings from the supplied notes and output. The figures are reconstructed schematics, not CAD or fabrication drawings. The original notes and MATLAB output are provided as supporting evidence.
