@@ -1,17 +1,4 @@
 
----
-layout: project
-title: Automotive Air Conditioning System Redesign
-description: Thermodynamic analysis and redesign of an automotive vapor-compression refrigeration system transitioning from R-134a to R-1234yf.
-technologies:
-  - Thermodynamics
-  - Refrigeration Systems
-  - Engineering Design
-  - Computational Analysis
-featured: false
-image: /assets/images/automotive-ac/cycle-schematic.svg
-imagealt: Automotive vapor-compression refrigeration cycle
----
 
 ## Executive Summary
 
