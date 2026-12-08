@@ -8,7 +8,7 @@ technologies:
   - Mechanics of Materials
   - Structural Optimization
 featured: false
-image: /assets/images/IMG_7864.webp
+image: /assets/images/final-elevation.svg
 imagealt: Original handwritten second-iteration design drawings of a four-panel variable-height Pratt truss pedestrian bridge.
 ---
 
