@@ -84,7 +84,7 @@ For example, with a pin-ended 2.121 m end post, the required inertia for a buckl
 
 ### Second Iteration: Four-Panel Pratt Truss
 
-[![Original second-iteration bridge design and design objectives]({{ '/assets/images/IMG_7864.webp' | relative_url }})]({{ '/assets/images/IMG_7864.webp' | relative_url }})
+[![Original second-iteration bridge design and design objectives]({{ '/assets/images/IMG_7864.jpeg' | relative_url }})]({{ '/assets/images/IMG_7864.jpeg' | relative_url }})
 
 *Figure 1. Original handwritten second-iteration design notes, documenting the lessons from the first iteration, revised design considerations, and preliminary front and top views of the four-panel Pratt truss. Click to enlarge.*
 
@@ -149,7 +149,7 @@ The final MATLAB script is available [here]({{ '/Pratt_Truss_Optimization.m' | r
 
 ### 1. Free-Body Diagrams and Internal Forces
 
-[![Original free-body diagrams and method-of-joints calculations]({{ '/assets/images/IMG_7865.webp' | relative_url }})]({{ '/assets/images/IMG_7865.webp' | relative_url }})
+[![Original free-body diagrams and method-of-joints calculations]({{ '/assets/images/IMG_7865.jpeg' | relative_url }})]({{ '/assets/images/IMG_7865.jpeg' | relative_url }})
 
 *Figure 2. Original handwritten free-body diagrams, support reaction calculations, method-of-joints analysis, and internal member force table for the revised four-panel Pratt truss. Click to enlarge.*
 
@@ -278,7 +278,7 @@ Unlike the initial Camelback design, every member in the revised geometry carrie
 
 ### 2. Material and Cross-Sectional Selection
 
-[![Original material selection, cross-sectional geometry and strength calculations]({{ '/assets/images/IMG_7863.webp' | relative_url }})]({{ '/assets/images/IMG_7863.webp' | relative_url }})
+[![Original material selection, cross-sectional geometry and strength calculations]({{ '/assets/images/IMG_7863.jpeg' | relative_url }})]({{ '/assets/images/IMG_7863.jpeg' | relative_url }})
 
 *Figure 3. Original handwritten material properties, cross-sectional selection, area and moment-of-inertia equations, symmetric member grouping, and preliminary strength constraints. Click to enlarge.*
 
@@ -373,7 +373,7 @@ These preliminary areas were calculated using pedestrian loading alone. They wer
 
 ### 3. Self-Weight and Recalculated Axial Forces
 
-[![Original self-weight derivation and recalculated axial force constraints]({{ '/assets/images/IMG_7862.webp' | relative_url }})]({{ '/assets/images/IMG_7862.webp' | relative_url }})
+[![Original self-weight derivation and recalculated axial force constraints]({{ '/assets/images/IMG_7862.jpeg' | relative_url }})]({{ '/assets/images/IMG_7862.jpeg' | relative_url }})
 
 *Figure 4. Original handwritten derivation of truss mass, distributed self-weight, the load scaling factor, and the revised axial area constraints. Click to enlarge.*
 
@@ -493,7 +493,7 @@ The lower-chord areas were treated separately because those members experience b
 
 ### 4. Lower-Chord Bending and Combined Stress
 
-[![Original lower-chord free-body, shear force and bending moment diagrams]({{ '/assets/images/IMG_7861.webp' | relative_url }})]({{ '/assets/images/IMG_7861.webp' | relative_url }})
+[![Original lower-chord free-body, shear force and bending moment diagrams]({{ '/assets/images/IMG_7861.jpeg' | relative_url }})]({{ '/assets/images/IMG_7861.jpeg' | relative_url }})
 
 *Figure 5. Original handwritten lower-chord free-body diagram, shear and bending moment diagrams, maximum bending moment derivation, and combined normal-stress constraints. Click to enlarge.*
 
@@ -582,7 +582,7 @@ The final reported lower-chord stresses remained below the modeled allowable nor
 
 ### 5. Deflection Analysis: Unit-Load Method
 
-[![Original unit-load method calculations and deflection constraints]({{ '/assets/images/IMG_7860.webp' | relative_url }})]({{ '/assets/images/IMG_7860.webp' | relative_url }})
+[![Original unit-load method calculations and deflection constraints]({{ '/assets/images/IMG_7860.jpeg' | relative_url }})]({{ '/assets/images/IMG_7860.jpeg' | relative_url }})
 
 *Figure 6. Original handwritten unit-load method formulation, axial and bending deformation sketches, joint displacement equations, and final displacement constraints. Click to enlarge.*
 
@@ -779,7 +779,7 @@ The inner-panel midpoint criterion ultimately governs the reported optimization.
 
 ### 6. Crossbeams and Decking
 
-[![Original crossbeam and decking design calculations]({{ '/assets/images/IMG_7859.webp' | relative_url }})]({{ '/assets/images/IMG_7859.webp' | relative_url }})
+[![Original crossbeam and decking design calculations]({{ '/assets/images/IMG_7859.jpeg' | relative_url }})]({{ '/assets/images/IMG_7859.jpeg' | relative_url }})
 
 *Figure 7. Original handwritten transverse connecting member and decking calculations, including material selection, free-body diagrams, bending stress analysis, component masses, and the decision to incorporate their weights into the final MATLAB optimization. Click to enlarge.*
 
